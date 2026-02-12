@@ -1,0 +1,171 @@
+<!--
+PAKET WEBSITE PEMBELAJARAN PYTHON – SMA FASE F
+Struktur file (pisahkan saat digunakan):
+1. index.html
+2. materi.html
+3. lkpd.html
+4. projek.html
+5. refleksi.html
+Semua file saling terhubung melalui menu navigasi
+-->
+
+<!-- ================= materi.html ================= -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>materi</title>
+  <style>
+    body{font-family:Arial;margin:0;background:#f8fafc}
+    header,footer{background:#020617;color:#fff;text-align:center;padding:20px}
+    nav{background:#1e293b;padding:10px;text-align:center}
+    nav a{color:#fff;margin:0 10px;text-decoration:none}
+    section{padding:35px;background:#fff;margin:20px;border-radius:12px}
+    pre{background:#020617;color:#e5e7eb;padding:15px;border-radius:8px}
+  </style>
+</head>
+<body>
+<header>
+  <h1>Materi Lengkap Python Dasar</h1>
+  <p>SMA Informatika • Fase F</p>
+</header>
+<nav>
+  <a href="index.html">Beranda</a>
+  <a href="materi.html">Materi</a>
+  <a href="lkpd.html">LKPD</a>
+  <a href="projek.html">Projek</a>
+  <a href="refleksi.html">Refleksi</a>
+</nav>
+
+<section>
+  <h2>1. Variabel dan Tipe Data</h2>
+  <p>Variabel dalam Python adalah penampung nilai atau data yang digunakan untuk menyimpan informasi selama program dijalankan, sedangkan tipe data menentukan jenis nilai yang dapat disimpan dan bagaimana data tersebut diproses oleh komputer. Python menggunakan sistem dynamic typing, artinya tipe data tidak perlu dideklarasikan secara eksplisit karena akan dikenali otomatis berdasarkan nilai yang diberikan. Pemahaman tentang variabel dan tipe data sangat penting karena menjadi dasar dalam membangun algoritma, mengolah data, dan memastikan operasi yang dilakukan sesuai dengan jenis datanya.</p>
+
+  <h3>a. Numbers</h3>
+  <p>Tipe data Numbers dalam Python digunakan untuk merepresentasikan bilangan dan terbagi menjadi beberapa jenis utama seperti integer (bilangan bulat) dan float (bilangan desimal). Tipe ini memungkinkan dilakukan berbagai operasi aritmatika seperti penjumlahan, pengurangan, perkalian, pembagian, hingga operasi lanjutan seperti pemangkatan dan modulus. Numbers sangat sering digunakan dalam pemecahan masalah komputasional yang melibatkan perhitungan matematis, analisis data, dan simulasi.</p>
+  <pre>
+angka = 10        # integer
+pecahan = 3.14   # float
+print(angka + pecahan)
+  </pre>
+
+  <h3>b. Boolean</h3>
+  <p>Boolean adalah tipe data yang hanya memiliki dua nilai, yaitu True dan False, yang digunakan untuk merepresentasikan kondisi logis dalam program. Boolean biasanya dihasilkan dari operasi perbandingan atau logika dan berperan penting dalam pengambilan keputusan, seperti pada percabangan dan pengulangan. Dengan Boolean, program dapat menentukan apakah suatu kondisi terpenuhi atau tidak, sehingga memungkinkan sistem bekerja secara adaptif dan responsif terhadap berbagai situasi.</p>
+  <pre>
+benar = True
+salah = False
+print(benar and salah)
+  </pre>
+
+  <h3>c. Sequence Types (String, List, Tuple)</h3>
+  <p>Sequence types adalah tipe data berurutan yang menyimpan kumpulan elemen dalam suatu urutan tertentu, seperti string, list, dan tuple. String digunakan untuk menyimpan teks, list digunakan untuk menyimpan kumpulan data yang dapat diubah (mutable), sedangkan tuple menyimpan data yang tidak dapat diubah (immutable). Sequence types memungkinkan akses data berdasarkan indeks, memudahkan manipulasi data, serta sering digunakan dalam pengolahan informasi, iterasi, dan penyimpanan dataset sederhana.</p>
+  <pre>
+nama = "Ahmad"              # string
+nilai = [80, 85, 90]        # list
+koordinat = (10, 20)        # tuple
+print(nama)
+print(nilai[0])
+  </pre>
+
+  <h3>d. Set</h3>
+  <p>Set adalah tipe data yang digunakan untuk menyimpan kumpulan elemen unik tanpa urutan tertentu, sehingga tidak mengizinkan adanya duplikasi data. Set sangat berguna dalam operasi matematika seperti irisan, gabungan, dan selisih himpunan, serta dalam kasus yang memerlukan penghilangan data ganda secara otomatis. Dalam konteks berpikir komputasional, set membantu siswa memahami konsep himpunan dan efisiensi dalam pengelolaan data.</p>
+  <pre>
+hobi = {"membaca", "coding", "membaca"}
+print(hobi)  # data duplikat akan dihapus
+  </pre>
+
+  <h3>e. Dictionary</h3>
+  <p>Dictionary adalah tipe data yang menyimpan pasangan key-value, di mana setiap kunci (key) bersifat unik dan digunakan untuk mengakses nilai (value) yang terkait. Struktur ini sangat efektif untuk merepresentasikan data terstruktur seperti biodata siswa, konfigurasi sistem, atau hasil pengolahan data. Dictionary mendukung pengambilan data yang cepat dan terorganisasi, sehingga sangat penting dalam pengembangan aplikasi yang membutuhkan pengelolaan informasi kompleks.</P>
+  <pre>
+siswa = {
+  "nama": "Ali",
+  "kelas": "XI",
+  "nilai": 88
+}
+print(siswa["nama"])
+  </pre>
+</section>
+
+<section>
+  <h2>2. Input dan Output</h2>
+  <p>Input dan output merupakan mekanisme interaksi antara pengguna dan program, di mana input digunakan untuk menerima data dari pengguna dan output digunakan untuk menampilkan hasil pemrosesan data. Dalam Python, fungsi input() memungkinkan program menerima masukan dalam bentuk teks yang dapat dikonversi ke tipe data lain, sedangkan print() digunakan untuk menampilkan informasi ke layar. Konsep ini penting karena menjadikan program bersifat dinamis dan dapat digunakan dalam berbagai skenario nyata.</p>
+  <pre>
+nama = input("Masukkan nama: ")
+usia = int(input("Masukkan usia: "))
+print("Halo", nama)
+print("Tahun depan usia kamu", usia + 1)
+  </pre>
+</section>
+
+<section>
+  <h2>3. Operasi Dasar Python</h2>
+  <p>Operator dalam Python adalah simbol yang digunakan untuk melakukan operasi terhadap nilai atau variabel, seperti operasi aritmatika, perbandingan, dan logika. Operator aritmatika digunakan untuk perhitungan matematis, operator perbandingan menghasilkan nilai Boolean berdasarkan relasi dua nilai, dan operator logika menggabungkan beberapa kondisi. Penguasaan operator memungkinkan siswa membangun ekspresi logis yang menjadi dasar dalam pengambilan keputusan dan perancangan algoritma.</p>
+
+  <h3>a. Operator Aritmatika</h3>
+  <pre>
+a = 10
+b = 3
+print(a + b)   # tambah
+print(a - b)   # kurang
+print(a * b)   # kali
+print(a / b)   # bagi
+print(a % b)   # sisa bagi
+  </pre>
+
+  <h3>b. Operator Perbandingan</h3>
+  <pre>
+print(a > b)
+print(a == b)
+print(a != b)
+  </pre>
+
+  <h3>c. Operator Logika</h3>
+  <pre>
+x = True
+y = False
+print(x and y)
+print(x or y)
+print(not x)
+  </pre>
+</section>
+
+<section>
+  <h2>4. Percabangan (If – Elif – Else)</h2>
+  <p>Percabangan adalah struktur kontrol dalam pemrograman yang memungkinkan program mengambil keputusan berdasarkan kondisi tertentu menggunakan pernyataan if, elif, dan else. Dengan percabangan, alur program dapat berubah sesuai dengan hasil evaluasi kondisi logis yang diberikan. Konsep ini sangat penting dalam pemecahan masalah karena memungkinkan program menangani berbagai kemungkinan situasi secara sistematis dan terstruktur.</p>
+  <pre>
+nilai = int(input("Masukkan nilai: "))
+
+if nilai >= 85:
+    print("Predikat A")
+elif nilai >= 75:
+    print("Predikat B")
+elif nilai >= 65:
+    print("Predikat C")
+else:
+    print("Perlu Perbaikan")
+  </pre>
+</section>
+
+<section>
+  <h2>5. Pengulangan (Looping)</h2>
+  <p>Pengulangan adalah struktur kontrol yang digunakan untuk menjalankan blok kode secara berulang selama kondisi tertentu terpenuhi, menggunakan pernyataan for atau while. Perulangan for biasanya digunakan ketika jumlah iterasi sudah diketahui, sedangkan while digunakan ketika pengulangan bergantung pada kondisi logis tertentu. Konsep ini membantu meningkatkan efisiensi program karena menghindari penulisan kode yang berulang secara manual serta mendukung pemrosesan data dalam jumlah besar.</p>
+
+  <h3>a. Perulangan For</h3>
+  <pre>
+for i in range(1, 6):
+    print("Perulangan ke-", i)
+  </pre>
+
+  <h3>b. Perulangan While</h3>
+  <pre>
+hitung = 1
+while hitung <= 5:
+    print("Hitung:", hitung)
+    hitung += 1
+  </pre>
+</section>
+
+<footer>SMA KHALIFAH BOARDING SCHOOL - Materi Lengkap Python • SMA Fase F</footer>
+</body>
+</html>
+
